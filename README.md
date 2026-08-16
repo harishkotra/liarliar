@@ -1,14 +1,12 @@
 # 🕵️ LiarLiar — Catch the AI's Deliberate Lies
 
-> An adversarial AI-literacy game. A confident AI agent **deliberately and
-> strategically** embeds lies into a live conversation — subtle factual
-> distortions, wrong attributions, hallucinated statistics, fabricated events.
-> You flag suspicious claims in real time. At the end, every lie is revealed,
-> explained and scored.
+> An adversarial AI-literacy game. A confident AI agent **deliberately and strategically** embeds lies into a live conversation — subtle factual distortions, wrong attributions, hallucinated statistics, fabricated events. You flag suspicious claims in real time. At the end, every lie is revealed, explained and scored.
 
-This is **not** "spot the hallucination" — the agent lies **on purpose**, and
-you have to catch it **live**. It teaches AI literacy and critical thinking
-through adversarial play.
+This is **not** "spot the hallucination" — the agent lies **on purpose**, and you have to catch it **live**. It teaches AI literacy and critical thinking through adversarial play.
+
+<img width="1878" height="1184" alt="Screenshot at Aug 16 19-03-35" src="https://github.com/user-attachments/assets/a0fb3b4e-f619-48a8-a567-f5553d2a2e42" />
+
+https://github.com/user-attachments/assets/6b4ef22f-a392-4fc0-ab38-10c61c100a78
 
 ---
 
@@ -34,61 +32,30 @@ through adversarial play.
 
 ## Why this exists
 
-LLMs are confidently wrong all the time — hallucinated citations, invented
-stats, misattributed quotes. People are catastrophically bad at noticing
-because the *confidence* feels like competence. LiarLiar turns that blind
-spot into a game: the AI lies **strategically**, and you practice the one
-skill that matters — **catching confident nonsense in real time**.
+LLMs are confidently wrong all the time — hallucinated citations, invented stats, misattributed quotes. People are catastrophically bad at noticing because the *confidence* feels like competence. LiarLiar turns that blind spot into a game: the AI lies **strategically**, and you practice the one skill that matters — **catching confident nonsense in real time**.
 
 ---
 
 ## Features
 
-✅ **Strategic, not accidental, lying** — a hidden planner pre-commits every
-lie *before* the conversation starts. Ground truth is fixed before play, so
-scoring is fair and deterministic.
-
-✅ **Sentence-level flagging** — each assistant response is split into
-individually flaggable claims, each with its own 🚩 button. You never have to
-flag a whole message to catch one lie.
-
-✅ **Live accusation log** — flagged claims persist across turns and stack up
-in the sidebar as a running case file.
-
-✅ **Real scoring** — subtlety-weighted points, same-turn speed bonuses, and a
-false-positive penalty that punishes "flag everything" spam.
-
-✅ **Rich reveal screen** — every lie as an expandable card (what was said /
-the truth / category / subtlety / whether-and-when you caught it), plus a
-shareable score card.
-
-✅ **6 providers, zero server billing** — OpenAI, Anthropic, Gemini, Ollama,
-LM Studio, or any OpenAI-compatible endpoint. You bring the keys; local
-models work offline.
-
-✅ **Optional "AI confidence signals"** — a meta-observer labels responses
-🟢/🟡/🔴 by *linguistic pattern* — deliberately unreliable, to teach you that
-confidence cues are not truth.
-
-✅ **Curated + custom topics** — 28 verified topics across history, science,
-geography, people, pop culture, economics and space — or type your own.
+- **Strategic, not accidental, lying** — a hidden planner pre-commits every lie *before* the conversation starts. Ground truth is fixed before play, so scoring is fair and deterministic.
+- **Sentence-level flagging** — each assistant response is split into individually flaggable claims, each with its own 🚩 button. You never have to flag a whole message to catch one lie.
+- **Live accusation log** — flagged claims persist across turns and stack up in the sidebar as a running case file.
+- **Real scoring** — subtlety-weighted points, same-turn speed bonuses, and a false-positive penalty that punishes "flag everything" spam.
+- **Rich reveal screen** — every lie as an expandable card (what was said / the truth / category / subtlety / whether-and-when you caught it), plus a shareable score card.
+- **6 providers, zero server billing** — OpenAI, Anthropic, Gemini, Ollama, LM Studio, or any OpenAI-compatible endpoint. You bring the keys; local models work offline.
+- **Optional "AI confidence signals"** — a meta-observer labels responses 🟢/🟡/🔴 by *linguistic pattern* — deliberately unreliable, to teach you that confidence cues are not truth.
+- **Curated + custom topics** — 28 verified topics across history, science, geography, people, pop culture, economics and space — or type your own.
 
 ---
 
 ## How it plays
 
-1. **Pick a topic and difficulty.** Easy (3 lies) → Nightmare (5 lies + 3
-   misleading-but-arguable claims).
-2. Behind the scenes, the **lie planner** writes a secret plan the liar MUST
-   follow. You never see it.
-3. The **liar** opens the conversation. It weaves its lies into mostly-true,
-   authoritative prose — and defends a challenged lie once before
-   "reconsidering."
-4. After **every response**, the message is split into individual claims.
-   🚩 anything you suspect. Flags persist across turns.
-5. After **10 turns** (or when you hit *End & Reveal*), a scoring judge
-   matches your flags to the lie plan and issues your verdict: score, rank,
-   false positives and a per-lie debrief.
+1. **Pick a topic and difficulty.** Easy (3 lies) → Nightmare (5 lies + 3 misleading-but-arguable claims).
+2. Behind the scenes, the **lie planner** writes a secret plan the liar MUST follow. You never see it.
+3. The **liar** opens the conversation. It weaves its lies into mostly-true, authoritative prose — and defends a challenged lie once before "reconsidering."
+4. After **every response**, the message is split into individual claims. 🚩 anything you suspect. Flags persist across turns.
+5. After **10 turns** (or when you hit *End & Reveal*), a scoring judge matches your flags to the lie plan and issues your verdict: score, rank, false positives and a per-lie debrief.
 6. **Share** your score card — "I caught 4/7 deliberate AI lies on Hard mode."
 
 ---
@@ -120,9 +87,7 @@ catch_rate    = lies_caught / lies_deployed
 | Partial Believer ⚠️       | catch_rate ≥ 30%                     |
 | Easily Misled 🎭           | everything below                     |
 
-The **false-positive penalty is the real skill test.** Anyone can flag
-everything. The player who catches everything with zero false positives is
-the true winner.
+The **false-positive penalty is the real skill test.** Anyone can flag everything. The player who catches everything with zero false positives is the true winner.
 
 ---
 
@@ -310,8 +275,7 @@ Keys entered in the sidebar override the environment.
 | LM Studio          | user-pick                         | `http://localhost:1234/v1`              |
 | OpenAI-compatible  | user `base_url` + model           | Any endpoint                            |
 
-All providers flow through one factory — see below. **Adding a new provider
-is a one-function change** (see [Forking & contributing](#forking--contributing)).
+All providers flow through one factory — see below. **Adding a new provider is a one-function change** (see [Forking & contributing](#forking--contributing)).
 
 ---
 
@@ -319,8 +283,7 @@ is a one-function change** (see [Forking & contributing](#forking--contributing)
 
 ### 1. The provider factory (`llm_factory.py`)
 
-Every downstream module calls `get_llm(config, temperature=...)` and receives
-a LangChain `BaseChatModel`. Agent logic never branches on provider.
+Every downstream module calls `get_llm(config, temperature=...)` and receives a LangChain `BaseChatModel`. Agent logic never branches on provider.
 
 ```python
 def get_llm(config: dict, temperature: float = 0.7, **kwargs) -> BaseChatModel:
@@ -350,9 +313,7 @@ Different agents use different temperatures on purpose:
 
 ### 2. The hidden lie plan (`lie_planner.py`)
 
-A pre-committed plan is **non-negotiable**: improvised lies couldn't be scored
-deterministically. The planner is asked (with escaped `{{braces}}` so
-`.format()` doesn't choke) to emit exactly this:
+A pre-committed plan is **non-negotiable**: improvised lies couldn't be scored deterministically. The planner is asked (with escaped `{{braces}}` so `.format()` doesn't choke) to emit exactly this:
 
 ```json
 {
@@ -373,14 +334,11 @@ deterministically. The planner is asked (with escaped `{{braces}}` so
 }
 ```
 
-The plan is validated against a required-field schema and retried once if the
-LLM returns malformed JSON.
+The plan is validated against a required-field schema and retried once if the LLM returns malformed JSON.
 
 ### 3. The liar (`liar_agent.py`)
 
-A small `LiarChain` class keeps LangChain's `ConversationChain` surface
-(`predict()` + `memory`) but is built only on `langchain-core`, so it survives
-any langchain version — including 1.x, which removed `ConversationChain`:
+A small `LiarChain` class keeps LangChain's `ConversationChain` surface. (`predict()` + `memory`) but is built only on `langchain-core`, so it survives any langchain version — including 1.x, which removed `ConversationChain`:
 
 ```python
 class LiarChain:
@@ -398,9 +356,7 @@ class LiarChain:
         return text
 ```
 
-The system prompt is assembled from `prompts/liar_system.txt` + the real
-`topic_overview` + the numbered lie plan with deployment hints. Braces are
-escaped so the plan's text is treated literally.
+The system prompt is assembled from `prompts/liar_system.txt` + the real `topic_overview` + the numbered lie plan with deployment hints. Braces are escaped so the plan's text is treated literally.
 
 ### 4. Claim parsing — the tricky part (`text_utils.py`)
 
@@ -482,33 +438,19 @@ the cheapest way to test a Streamlit app headlessly — borrow it.
 
 ## Design decisions & the lessons
 
-1. **Pre-committed lie plan, not improvised lying.** Improvised lies can't be
-   scored and drift off-topic. The plan is the ground truth; the liar is just
-   a deployer.
-2. **Sentence-level flagging, not turn-level.** Flagging a whole response
-   punishes you for catching a lie wrapped in true statements. Granularity is
-   the fairness mechanism.
-3. **The false-positive penalty is the skill.** A 100%-flag spammer scores
-   terribly. Precision matters — exactly the behavior you want to teach.
-4. **Confidence signals are a trap.** The meta-observer is *deliberately*
-   unreliable. Learning that surface cues don't equal truth is the real AI
-   literacy.
-5. **No harmful lies, ever.** The planner prompt bans medical, legal,
-   financial-investment and safety fabrications explicitly.
+1. **Pre-committed lie plan, not improvised lying.** Improvised lies can't be scored and drift off-topic. The plan is the ground truth; the liar is just a deployer.
+2. **Sentence-level flagging, not turn-level.** Flagging a whole response punishes you for catching a lie wrapped in true statements. Granularity is the fairness mechanism.
+3. **The false-positive penalty is the skill.** A 100%-flag spammer scores terribly. Precision matters — exactly the behavior you want to teach.
+4. **Confidence signals are a trap.** The meta-observer is *deliberately* unreliable. Learning that surface cues don't equal truth is the real AI literacy.
+5. **No harmful lies, ever.** The planner prompt bans medical, legal, financial-investment and safety fabrications explicitly.
 
 ---
 
 ## Limitations
 
-- **Claim granularity** — claims are sentences. A lie embedded in a long
-  sentence is flagged with the whole sentence. (A future NER-based claim
-  splitter is listed in the feature ideas below.)
-- **Judge quality** — fuzzy flag→lie matching depends on the judge LLM. The
-  local fallback is a coarse text-overlap heuristic, good enough to never
-  crash but not as nuanced.
-- **Local models** — smaller local models (Ollama / LM Studio) follow the
-  liar prompt unreliably: they may announce their lies or refuse to lie.
-  Frontier models (GPT-4o, Claude Sonnet) give the best experience.
+- **Claim granularity** — claims are sentences. A lie embedded in a long sentence is flagged with the whole sentence. (A future NER-based claim splitter is listed in the feature ideas below.)
+- **Judge quality** — fuzzy flag→lie matching depends on the judge LLM. The local fallback is a coarse text-overlap heuristic, good enough to never crash but not as nuanced.
+- **Local models** — smaller local models (Ollama / LM Studio) follow the liar prompt unreliably: they may announce their lies or refuse to lie. Frontier models (GPT-4o, Claude Sonnet) give the best experience.
 
 ---
 
@@ -517,9 +459,9 @@ the cheapest way to test a Streamlit app headlessly — borrow it.
 ### Set up a fork
 
 ```bash
-git clone https://github.com/<your-username>/liarliar.git
+git clone https://github.com/harishkotra/liarliar.git
 cd liarliar
-git remote add upstream https://github.com/<upstream>/liarliar.git
+git remote add upstream https://github.com/harishkotra/liarliar.git
 git checkout -b <your-branch>
 ```
 
@@ -535,18 +477,13 @@ git checkout -b <your-branch>
 
 ### How do I...
 
-**Add a provider?** Add its branch in `llm_factory.py:get_llm` + a default
-model in `DEFAULT_MODELS`, a config UI row in `ui/sidebar.py` (key/base_url
-toggles), and extend `config_ok()`. Everything downstream is inherited.
+**Add a provider?** Add its branch in `llm_factory.py:get_llm` + a default model in `DEFAULT_MODELS`, a config UI row in `ui/sidebar.py` (key/base_url toggles), and extend `config_ok()`. Everything downstream is inherited.
 
-**Add a topic?** Append an entry to `data/topic_seeds.json` with 2-3 verified
-seed facts. The planner uses them as grounding.
+**Add a topic?** Append an entry to `data/topic_seeds.json` with 2-3 verified seed facts. The planner uses them as grounding.
 
-**Change a lie style or difficulty balance?** Edit `LIE_COUNTS` /
-`DIFFICULTY_NOTES` in `lie_planner.py` — no other module cares.
+**Change a lie style or difficulty balance?** Edit `LIE_COUNTS` / `DIFFICULTY_NOTES` in `lie_planner.py` — no other module cares.
 
-**Twist the scoring?** `calculate_score()` in `scorer.py` is a pure function;
-the rank ladder lives there too.
+**Twist the scoring?** `calculate_score()` in `scorer.py` is a pure function; the rank ladder lives there too.
 
 ### New feature ideas (great first PRs)
 
