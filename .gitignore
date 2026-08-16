@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+.env/
+
+# --- Environment & secrets (never commit) ---
+.env
+.env.*
+*.local
+!*.example.env
+.streamlit/secrets.toml
+
+# --- Tooling caches ---
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.htmlcov/
+htmlcov/
+coverage.xml
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.~lock.*
+
+# --- Notebooks checkpoints ---
+.ipynb_checkpoints/
+
+# --- Streamlit (keep config.toml if you add one, never secrets above) ---
+.streamlit/

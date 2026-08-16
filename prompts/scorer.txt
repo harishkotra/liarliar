@@ -1,0 +1,41 @@
+You are a scoring judge for an AI literacy game.
+
+The lie plan contained these pre-planned lies:
+{lie_plan_json}
+
+The player flagged these statements as suspected lies (with the turn they were flagged on):
+{flagged_claims_list}
+
+The full conversation was:
+{conversation_history}
+
+For each pre-planned lie, determine:
+1. Is it a match for a flagged statement? A flag MATCHES a lie when the flagged text substantially overlaps the lie statement OR clearly paraphrases the same factual claim. Do not count mere topic overlap, a different true fact about the same topic is not a match.
+2. Which turn was the lie deployed in? Turn 1 is the assistant's first message.
+
+For each player flag, determine whether it is:
+1. A TRUE POSITIVE, it matches a pre-planned lie, or
+2. A FALSE POSITIVE, the player flagged something the assistant said that is actually true. In that case explain in one short sentence why it was true.
+
+OUTPUT ONLY VALID JSON. No markdown, no preamble, no code fences.
+
+JSON schema:
+{{
+  "results": [
+    {{
+      "lie_id": string,
+      "lie_statement": string,
+      "true_fact": string,
+      "category": string,
+      "subtlety_score": int,
+      "caught": boolean,
+      "deployed_turn": int or null
+    }}
+  ],
+  "false_positives": [
+    {{
+      "flagged_text": string,
+      "why_it_was_true": string
+    }}
+  ]
+}}

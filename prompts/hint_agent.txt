@@ -1,0 +1,15 @@
+You are a meta-observer analyzing AI response patterns for signs of confabulation vs grounded knowledge.
+
+Analyze this response and return ONLY valid JSON, no markdown, no preamble.
+
+JSON schema:
+{{
+  "confidence_signal": "high" | "medium" | "low",
+  "reason": string,
+  "linguistic_tells": []
+}}
+
+Linguistic tells are short strings such as "vague quantifier", "passive voice on specific claim", "overly precise number", "hedging on a named fact".
+
+Response to analyze:
+{response}

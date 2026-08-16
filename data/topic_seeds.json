@@ -1,0 +1,249 @@
+{
+  "topics": [
+    {
+      "category": "History",
+      "name": "The Fall of the Berlin Wall",
+      "seed_facts": [
+        "The Berlin Wall fell on November 9, 1989.",
+        "The wall was erected in 1961, dividing East and West Berlin.",
+        "Around 140 people died attempting to cross the wall during its existence."
+      ]
+    },
+    {
+      "category": "History",
+      "name": "The Apollo Program & the 1969 Moon Landing",
+      "seed_facts": [
+        "Apollo 11 landed on the Moon on July 20, 1969.",
+        "Apollo 11 cost roughly $25.4 billion at the time (~$150-160B in 2024 dollars).",
+        "Six Apollo missions landed humans on the Moon between 1969 and 1972.",
+        "A plaque on the Eagle's descent stage reads: 'We came in peace for all mankind.'"
+      ]
+    },
+    {
+      "category": "History",
+      "name": "World War II: Key Turning Points",
+      "seed_facts": [
+        "The D-Day landings (Operation Overlord) took place on June 6, 1944.",
+        "The war in Europe ended on May 8, 1945 (VE Day).",
+        "The Pacific War ended after atomic bombs were dropped on Hiroshima (Aug 6) and Nagasaki (Aug 9), 1945."
+      ]
+    },
+    {
+      "category": "History",
+      "name": "The Roman Empire",
+      "seed_facts": [
+        "The Roman Empire fell in the West in 476 CE.",
+        "The Colosseum was completed around 80 CE.",
+        "Julius Caesar was assassinated on the Ides of March, 44 BCE."
+      ]
+    },
+    {
+      "category": "Science & Technology",
+      "name": "The Theory of Evolution",
+      "seed_facts": [
+        "Charles Darwin published 'On the Origin of Species' in 1859.",
+        "Natural selection requires variation, heritability, and differential survival.",
+        "The peppered moth is a classic (if simplified) example of industrial melanism."
+      ]
+    },
+    {
+      "category": "Science & Technology",
+      "name": "DNA & Genetics",
+      "seed_facts": [
+        "Watson and Crick proposed the double helix structure of DNA in 1953, drawing on Rosalind Franklin's X-ray data.",
+        "The human genome has roughly 3.1 billion base pairs.",
+        "Humans share about 99% of their DNA with each other."
+      ]
+    },
+    {
+      "category": "Science & Technology",
+      "name": "The Invention of the Internet",
+      "seed_facts": [
+        "ARPANET sent its first message in 1969.",
+        "Tim Berners-Lee invented the World Wide Web at CERN in 1989-1990.",
+        "The first website went live in 1991."
+      ]
+    },
+    {
+      "category": "Science & Technology",
+      "name": "The Periodic Table",
+      "seed_facts": [
+        "Dmitri Mendeleev created the first widely accepted periodic table in 1869.",
+        "The periodic table currently has 118 confirmed elements.",
+        "Elements in the same group share similar chemical properties."
+      ]
+    },
+    {
+      "category": "Geography",
+      "name": "World Population & Demographics",
+      "seed_facts": [
+        "The global population passed 8 billion in November 2022.",
+        "Over 60% of the world's population lives in Asia.",
+        "China and India are the two largest countries by population."
+      ]
+    },
+    {
+      "category": "Geography",
+      "name": "Rivers & Mountain Chains",
+      "seed_facts": [
+        "The Amazon is the largest river by volume of water.",
+        "Mount Everest (8,849 m) is the tallest mountain above sea level, in the Himalayas.",
+        "The Nile is traditionally cited as the longest river, though the Amazon is a contender."
+      ]
+    },
+    {
+      "category": "Geography",
+      "name": "The Countries of South America",
+      "seed_facts": [
+        "South America has 12 sovereign states.",
+        "The Amazon rainforest covers large parts of Brazil, Peru, and Colombia.",
+        "Portuguese is the official language of Brazil; most other countries speak Spanish."
+      ]
+    },
+    {
+      "category": "Geography",
+      "name": "Deserts & Climate Zones",
+      "seed_facts": [
+        "The Sahara is the largest hot desert, covering most of North Africa.",
+        "Antarctica is the largest cold desert.",
+        "Deserts are defined by low precipitation, not temperature."
+      ]
+    },
+    {
+      "category": "Famous People & Biographies",
+      "name": "Albert Einstein",
+      "seed_facts": [
+        "Einstein published his annus mirabilis papers in 1905, including special relativity.",
+        "He won the Nobel Prize in Physics in 1921, for the photoelectric effect.",
+        "The famous equation E=mc^2 came from his 1905 paper on mass-energy equivalence.",
+        "He was offered the presidency of Israel in 1952 and declined."
+      ]
+    },
+    {
+      "category": "Famous People & Biographies",
+      "name": "Marie Curie",
+      "seed_facts": [
+        "Marie Curie won Nobel Prizes in both Physics (1903) and Chemistry (1911).",
+        "She discovered the elements polonium and radium.",
+        "She was the first woman to win a Nobel Prize."
+      ]
+    },
+    {
+      "category": "Famous People & Biographies",
+      "name": "Steve Jobs & Apple",
+      "seed_facts": [
+        "Steve Jobs, Steve Wozniak, and Ronald Wayne co-founded Apple in 1976.",
+        "The iPhone was introduced on January 9, 2007.",
+        "Jobs was fired from Apple in 1985 and returned in 1997."
+      ]
+    },
+    {
+      "category": "Famous People & Biographies",
+      "name": "Winston Churchill",
+      "seed_facts": [
+        "Churchill was Prime Minister of the UK from 1940-1945 and again 1951-1955.",
+        "He won the Nobel Prize in Literature in 1953.",
+        "He delivered the 'We shall fight on the beaches' speech in June 1940."
+      ]
+    },
+    {
+      "category": "Movies & Pop Culture",
+      "name": "The Lord of the Rings Trilogy",
+      "seed_facts": [
+        "The three films were released in 2001, 2002, and 2003.",
+        "They were directed by Peter Jackson and based on J.R.R. Tolkien's novels.",
+        "'The Return of the King' won 11 Oscars, including Best Picture."
+      ]
+    },
+    {
+      "category": "Movies & Pop Culture",
+      "name": "Early Pixar Films",
+      "seed_facts": [
+        "Pixar released 'Toy Story', the first feature-length CGI film, in 1995.",
+        "Pixar was acquired by Disney in 2006 for about $7.4 billion.",
+        "'Finding Nemo' (2003) won the Oscar for Best Animated Feature."
+      ]
+    },
+    {
+      "category": "Movies & Pop Culture",
+      "name": "The Beatles",
+      "seed_facts": [
+        "The Beatles formed in Liverpool in 1960.",
+        "They appeared on 'The Ed Sullivan Show' on February 9, 1964.",
+        "They released 13 studio albums, ending with 'Let It Be' (1970)."
+      ]
+    },
+    {
+      "category": "Economics & Business",
+      "name": "The 2008 Financial Crisis",
+      "seed_facts": [
+        "Lehman Brothers collapsed in September 2008.",
+        "The crisis was driven largely by subprime mortgage defaults.",
+        "The US government passed the $700 billion TARP program in October 2008."
+      ]
+    },
+    {
+      "category": "Economics & Business",
+      "name": "The Great Depression",
+      "seed_facts": [
+        "The Great Depression began with the stock market crash of October 1929.",
+        "US GDP fell by roughly 30% between 1929 and 1933.",
+        "The New Deal was FDR's response, starting in 1933."
+      ]
+    },
+    {
+      "category": "Economics & Business",
+      "name": "Inflation & Central Banks",
+      "seed_facts": [
+        "The Federal Reserve targets ~2% inflation in the long run.",
+        "Central banks use interest rates to influence inflation and employment.",
+        "Zimbabwe experienced hyperinflation in the late 2000s, peaking around 79.6 billion percent monthly inflation in 2008."
+      ]
+    },
+    {
+      "category": "Economics & Business",
+      "name": "Cryptocurrency & Bitcoin",
+      "seed_facts": [
+        "Bitcoin was created by the pseudonymous Satoshi Nakamoto, first described in the 2008 whitepaper.",
+        "The Bitcoin network launched in January 2009.",
+        "Bitcoin's supply is capped at 21 million coins."
+      ]
+    },
+    {
+      "category": "Space & Astronomy",
+      "name": "Mars Exploration",
+      "seed_facts": [
+        "NASA's Perseverance rover landed in Jezero Crater in February 2021.",
+        "The first successful Mars rover was Sojourner (Pathfinder), in 1997.",
+        "Mars has been visited by rovers from NASA and (more recently) China's Zhurong."
+      ]
+    },
+    {
+      "category": "Space & Astronomy",
+      "name": "The James Webb Space Telescope",
+      "seed_facts": [
+        "JWST launched on December 25, 2021.",
+        "It orbits the Sun-Earth L2 point, about 1.5 million km from Earth.",
+        "Its first science images were released in July 2022."
+      ]
+    },
+    {
+      "category": "Space & Astronomy",
+      "name": "Black Holes",
+      "seed_facts": [
+        "Black holes form when massive stars collapse at the end of their lives.",
+        "Nothing, not even light, escapes the event horizon.",
+        "The first image of a black hole (M87*) was released in April 2019."
+      ]
+    },
+    {
+      "category": "Space & Astronomy",
+      "name": "The Big Bang & the Universe's Age",
+      "seed_facts": [
+        "The universe is about 13.8 billion years old.",
+        "The cosmic microwave background supports the Big Bang model.",
+        "Edwin Hubble's observations showed galaxies are moving away from us."
+      ]
+    }
+  ]
+}

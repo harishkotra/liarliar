@@ -1,0 +1,12 @@
+import os
+
+_PROMPTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "prompts")
+
+
+def load_prompt(name: str) -> str:
+    with open(os.path.join(_PROMPTS_DIR, name), encoding="utf-8") as f:
+        return f.read()
+
+
+def format_prompt(name: str, **kwargs) -> str:
+    return load_prompt(name).format(**kwargs)
